@@ -1,5 +1,16 @@
 # Bert VR patch notes
 
+<!-- 0.9.1 -->
+## Bert VR 0.9.1
+
+**Fixed**
+- Your body no longer goes through the floor. It leans back when you get close to the ground
+- You can enter the Lab again: press OPEN next to the big door in the spawn
+- The Owner door moved to the left wall, with nothing in the way
+
+Everyone needs 0.9.1 to play together.
+<!-- /0.9.1 -->
+
 <!-- 0.9.0 -->
 ## Bert VR 0.9.0
 
