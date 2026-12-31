@@ -1,5 +1,20 @@
 # Bert VR patch notes
 
+<!-- 0.9.2 -->
+## Bert VR 0.9.2
+
+**Be The Monster**
+- Caught players stick to the monster's hand with no delay, and you can grab them from further away
+- The monster now spawns far from where the survivors really are
+- Exit doors no longer appear behind a pillar
+
+**Game**
+- Falling into the void kills you right away
+- Your body stays upright and rests on the floor, without going through it
+
+Everyone needs 0.9.2 to play together.
+<!-- /0.9.2 -->
+
 <!-- 0.9.1 -->
 ## Bert VR 0.9.1
 
