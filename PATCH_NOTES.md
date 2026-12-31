@@ -1,5 +1,28 @@
 # Bert VR patch notes
 
+<!-- 0.9.3 -->
+## Bert VR 0.9.3
+
+**BERTGUARD, our anti-cheat**
+- Blocks long arms, speed hacks, teleports and kills from far away
+- Blocks fake hosts, fake kicks, message spam and edited coins
+- Players who keep cheating are removed from the room
+- New REPORT desk in the Be The Monster lobby
+
+**Be The Monster**
+- 6 new mutant Berts. No legs, only arms, with tools stuck in their bodies: SMASHER, HOOKS, GRINDER, VOLTAGE, CHAINSAW, STITCHES
+- Same powers on **B** as before, and you can hear their tools coming
+- A monster hit no longer throws you under the map
+- Your body falls heavier and stops rolling everywhere
+
+**Game**
+- OWNER, CO-OWNER and ADMIN titles above the real staff
+- More realistic: walls and floors have relief, wet spots shine, shadows under everyone (lighter on Quest 1)
+- "Powered by BERTGUARD" on the loading screen
+
+Everyone needs 0.9.3 to play together.
+<!-- /0.9.3 -->
+
 <!-- 0.9.2 -->
 ## Bert VR 0.9.2
 
