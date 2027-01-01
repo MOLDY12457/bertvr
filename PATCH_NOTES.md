@@ -1,5 +1,17 @@
 # Bert VR patch notes
 
+<!-- 0.9.5 -->
+## Bert VR 0.9.5
+
+**New hands**
+- Brand new big Bert hands: two thick fingers and a big thumb
+- The back of your hand keeps your color. Dark fingers, light palms
+- Fingers bend to make a fist, point and grab
+- Torn off hands have the new shape too
+
+Everyone needs 0.9.5 to play together.
+<!-- /0.9.5 -->
+
 <!-- 0.9.4 -->
 ## Bert VR 0.9.4
 
