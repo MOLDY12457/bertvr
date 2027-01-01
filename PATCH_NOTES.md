@@ -1,5 +1,17 @@
 # Bert VR patch notes
 
+<!-- 0.9.6 -->
+## Bert VR 0.9.6
+
+**New loading screen**
+- The Bert VR artwork and logo now welcome you when the game starts
+
+**Menu**
+- Copyright line added: © 2026-2027 KAKOR & Oditiny
+
+Everyone needs 0.9.6 to play together.
+<!-- /0.9.6 -->
+
 <!-- 0.9.5 -->
 ## Bert VR 0.9.5
 
