@@ -1,5 +1,27 @@
 # Bert VR patch notes
 
+<!-- 0.9.4 -->
+## Bert VR 0.9.4
+
+**Be The Monster: new lobby**
+- Bigger room. Touch a map screen to vote, its name is on it
+- The first vote starts a 35 second timer. If everyone voted, the game starts right away
+
+**Be The Monster: new rules**
+- A match lasts 3 minutes 40
+- Every 40 seconds the survivors blink blue, only for the monster
+- Escape and you go to PARADISE, with a big screen showing what the monster sees
+- Dead, or joining late? You are a GHOST: a blue Bert skeleton that flies through walls. Only ghosts see and hear you
+- Ghosts see the monster in red and the survivors in blue, anywhere on the map
+
+**More scary**
+- The monster holds you like an object, and can throw you
+- Blood on your screen and much louder hits
+- Survivors hear the monster with a deep voice. The monster hears survivors with a high voice
+
+Everyone needs 0.9.4 to play together.
+<!-- /0.9.4 -->
+
 <!-- 0.9.3 -->
 ## Bert VR 0.9.3
 
